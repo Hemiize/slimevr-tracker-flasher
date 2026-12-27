@@ -20,7 +20,7 @@ A small Windows program that updates the firmware of **NekoNya SlimeVR trackers*
 
 ## Does it fit my trackers?
 
-| | |
+| Yours | |
 |---|---|
 | ✅ **NekoNya trackers** | firmware file `nekonya_tracker_uf2.uf2` |
 | ❌ **Other nRF / Smol Slime trackers** | recognized and left alone |
